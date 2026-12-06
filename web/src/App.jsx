@@ -5,6 +5,7 @@ import ProtectedRoute from './components/ProtectedRoute.jsx';
 import Home from './pages/Home.jsx';
 import Auth from './pages/Auth.jsx';
 import Profile from './pages/Profile.jsx';
+import UserProfile from './pages/UserProfile.jsx';
 import Placeholder from './pages/Placeholder.jsx';
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
             <Route path="/communities" element={<Placeholder title="Communities" text="Create and join communities. Coming soon." />} />
             <Route path="/login" element={<Auth mode="login" />} />
             <Route path="/register" element={<Auth mode="register" />} />
+            <Route path="/u/:username" element={<UserProfile />} />
             <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
             <Route path="*" element={<Placeholder title="Not found" text="That page doesn't exist." />} />
           </Routes>

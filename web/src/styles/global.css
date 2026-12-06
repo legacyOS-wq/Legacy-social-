@@ -76,3 +76,16 @@ h1, h2, h3 { font-family: var(--display); letter-spacing: -0.01em; }
 .error { color: #fca5a5; font-size: 0.88rem; }
 .auth a, .note a { color: var(--electric); }
 .note { margin-top: 14px; }
+
+/* profiles */
+.phead { display: flex; gap: 16px; align-items: center; margin-bottom: 8px; }
+.avatar { width: 72px; height: 72px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-size: 1.8rem; color: var(--electric); background: rgba(139, 92, 246, 0.14); border: 1px solid rgba(139, 92, 246, 0.4); flex-shrink: 0; }
+.badge { color: var(--electric); margin-left: 8px; text-shadow: 0 0 10px rgba(139, 92, 246, 0.7); }
+.bio { margin: 10px 0; line-height: 1.5; }
+.stats { display: flex; gap: 26px; margin: 14px 0; }
+.stats b { display: block; font-family: var(--display); font-size: 1.2rem; }
+.stats span { color: var(--muted); font-size: 0.8rem; }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.actions .btn.ghost { margin-top: 0; }
+.form textarea { width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--text); font: inherit; outline: none; resize: vertical; }
+.form textarea:focus { border-color: var(--violet); box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2); }

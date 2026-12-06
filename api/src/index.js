@@ -6,6 +6,7 @@ import session from 'express-session';
 import connectPgSimple from 'connect-pg-simple';
 import { pool, ensureSchema } from './db.js';
 import authRoutes from './routes/auth.js';
+import userRoutes from './routes/users.js';
 import { requireCsrf } from './middleware/security.js';
 
 const PORT = process.env.PORT || 4000;
@@ -39,6 +40,7 @@ app.use(session({
 
 app.use('/api', requireCsrf);
 app.use('/api/auth', authRoutes);
+app.use('/api/users', userRoutes);
 
 app.use((req, res) => res.status(404).json({ error: 'Not found' }));
 app.use((err, req, res, next) => {
